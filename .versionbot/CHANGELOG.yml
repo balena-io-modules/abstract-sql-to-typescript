@@ -1,4 +1,21 @@
 - commits:
+    - subject: Remove the package version from the generated typings file header
+      hash: 45c150811546ec2fe98639d96c3d6612de02144e
+      body: |
+        The version number was just causing code churn, particularly with
+        renovate bump dev dependencies causing new versions, without adding any
+        real benefit, since either the types would change with the new version
+        and show differences or they wouldn't change and hence there's no need
+        to regenerate the file
+      footer:
+        Change-type: minor
+        change-type: minor
+      author: Pagan Gazzard
+      nested: []
+  version: 6.2.0
+  title: ""
+  date: 2026-12-28T17:34:49.241Z
+- commits:
     - subject: Update dependency lint-staged to v17.7.1
       hash: 2a484289f2317d814fffd602442c8b2c4a96bc9c
       body: |
